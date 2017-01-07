@@ -1,4 +1,8 @@
-##Using the QR Code
+###Table of Contents
+* [Using the QR Code](#qr)
+* [Manually Entering Settings](#manual)
+
+##<a name="qr">Using the QR Code</a>
 
 If you are running PlexPy v2 you can use the QR Code feature to automatically add your Server Address and API Key.
 
@@ -13,7 +17,7 @@ If you are running PlexPy v2 you can use the QR Code feature to automatically ad
 
 __Note__: Make sure you use your public IP or domain name to load this QR code if you want to be able to use PlexPy Remote.... remotely.
 
-##Manually Entering Settings
+##<a name="manual">Manually Entering Settings</a>
 
 ###Sever Address
 
@@ -23,4 +27,5 @@ You may need to use `https://` for the protocol instead of `http://` if you are 
 __Note__: You do not need to add `:80` or `:443` if you are using those ports. Just make sure you have the correct protocol at the start.
 
 ###API Key
+
 Just enter your API key and make sure there are no leading or trailing spaces.
