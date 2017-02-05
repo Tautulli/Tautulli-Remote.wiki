@@ -1,3 +1,5 @@
+##Below are some errors you may run into and things that are likely causing them.
+
 ####<a name="unableconnect">Unable to connect to PlexPy. Check server configuration or network connection</a>
 * Check that your Hostname or IP address is correct
 * Make sure you have the correct port entered
