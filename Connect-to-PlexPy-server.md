@@ -8,11 +8,11 @@
 
 Enter the IP address of domain of your server here.
 
-Example: `192.168.1.1` or `plexpy.domain.com`.
+Example: `192.168.1.1` or `plexpy.domain.com` or `domain.com`.
 
 ####HTTP Port
 
-Enter the port you are using to access your PlexPy server here. If you normally access this in your browser without specifying a port then you will need to use 80 or 442 depending on if you are using HTTPS.
+Enter the port you are using to access your PlexPy server here. If you normally access PlexPy in your browser without specifying a port then you will need to use 80 or 443 depending on if you are using HTTPS.
 
 ####HTTP Root
 
