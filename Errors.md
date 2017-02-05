@@ -1,9 +1,3 @@
-###Table of Contents
-* [Unable to connect to PlexPy. Check server configuration or network connection](#unableconnect)
-* [Connection to PlexPy failed: Possible invalid server settings](#invalidsetting)
-* [Failed to authenticate with PlexPy or Plex](#failedauth)
-* [Handshake Failed / Port 80 is set when HTTPS is enabled](#httpsportmismatch)
-
 ####<a name="unableconnect">Unable to connect to PlexPy. Check server configuration or network connection</a>
 * Check that your Hostname or IP address is correct
 * Make sure you have the correct port entered
