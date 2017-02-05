@@ -1,8 +1,36 @@
 ###Table of Contents
-* [Using the QR Code](#qr)
 * [Manually Entering Settings](#manual)
+* [Using the QR Code](#qr)
 
-##<a name="qr">Using the QR Code</a>
+##<a name="manual">Manually Entering Settings</a>
+
+####HTTP Host
+
+Enter the IP address of domain of your server here.
+
+Example: `192.168.1.1` or `plexpy.domain.com`.
+
+####HTTP Port
+
+Enter the port you are using to access your PlexPy server here. If you normally access this in your browser without specifying a port then you will need to use 80 or 442 depending on if you are using HTTPS.
+
+####HTTP Root
+
+If you are using reverse proxy without a subdomain add the path here.
+
+Example: If you access PlexPy by going to `domain.com/plexpy` then you need to put `/plexpy` here.
+
+####Enable HTTPS
+
+Enable this if PlexPy or your reverse prexy is setup to use a secure connection.
+
+####Sever API Key
+
+Enter your PlexPy API key (found in PlexPy under Settings > Access Control).
+
+![manual_settings](https://github.com/wcomartin/PlexPy-Remote/wiki/images/updated_settings_small.png)
+
+##<a name="qr">Using the QR Code (PlexPy V2 ONLY)</a>
 
 If you are running PlexPy v2 you can use the QR Code feature to automatically add your Server Address and API Key.
 
@@ -16,19 +44,3 @@ If you are running PlexPy v2 you can use the QR Code feature to automatically ad
 ![qr_code_setting](https://github.com/wcomartin/PlexPy-Remote/wiki/images/qr_code_setting.png)
 
 __Note__: Make sure you use your public IP or domain name to load this QR code if you want to be able to use PlexPy Remote.... remotely.
-
-##<a name="manual">Manually Entering Settings</a>
-
-###Sever Address
-
-PlexPy Remote currently requires the full path for your server domain. This means if you access your server at `192.168.1.1` on port `8181` you will need to enter `http://192.168.1.1:8181` in PlexPy Remote.  
-You may need to use `https://` for the protocol instead of `http://` if you are using SSL.  
-
-![qr_code_setting](https://github.com/wcomartin/PlexPy-Remote/wiki/images/server_address_settings_thin.png)
-
-__Note__: You do not need to add `:80` or `:443` if you are using those ports. Just make sure you have the correct protocol at the start.  
-Example: `https://plexpy.domain.com:443` can just be entered as `https://plexpy.domain.com`.
-
-###API Key
-
-Just enter your API key and make sure there are no leading or trailing spaces.
