@@ -1,4 +1,4 @@
-####<a name="missing">Missing Media/Artwork</a>
+###<a name="missing">Missing Media/Artwork</a>
 If an item is missing from the Library or has the wrong artwork you need to refresh the media info for that library.
 
 Go into PlexPy and navigate to Libraries > [*Library Name*] > Media Info.
