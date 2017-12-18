@@ -1,8 +1,8 @@
-## The following gives a brief overview of using a few PlexPy API commands to verify connectivity
+## The following gives a brief overview of using a few Tautulli API commands to verify connectivity
 
 You can use a browser to run these commands however we recommend using [Postman](https://www.getpostman.com/).
 
-Make sure to use the same hostname or IP address as you have set in the PlexPy Remote app. API endpoint structure can be found [here](https://github.com/JonnyWong16/plexpy/blob/master/API.md).
+Make sure to use the same hostname or IP address as you have set in the Tautulli Remote app. API endpoint structure can be found [here](https://github.com/JonnyWong16/plexpy/blob/master/API.md).
 
 #### Get Activity
 get_activity
