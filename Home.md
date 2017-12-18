@@ -1,4 +1,4 @@
-#PlexPy Remote Wiki
+# PlexPy Remote Wiki
 
 How to Install
 * [Download on the Google Play Store](https://play.google.com/store/apps/details?id=com.williamcomartin.plexpyremote)
