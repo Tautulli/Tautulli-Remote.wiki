@@ -17,12 +17,12 @@ Put the full command in your web browser or into postman and make sure your outp
 
 Example:
 
-http://192.168.10.10/api/v2?apikey=aabbccdd&cmd=get_server_friendly_name
+`http://192.168.10.10/api/v2?apikey=aabbccdd&cmd=get_server_friendly_name`
 
-{
-  "response": {
-    "message": null,
-    "data": "SERVER NAME",
-    **"result": "success"**
-  }
-}
+`{`
+  `"response": {`
+    `"message": null,`
+    `"data": "SERVER NAME",`
+    `**"result": "success"**`
+  `}`
+`}`
