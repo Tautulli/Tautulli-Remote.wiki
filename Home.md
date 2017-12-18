@@ -4,7 +4,7 @@ How to Install
 * [Download on the Google Play Store](https://play.google.com/store/apps/details?id=com.williamcomartin.plexpyremote)
 
 How to Connect Tautulli Remote to Tautulli
-* [Connect to Tautulli server](https://github.com/wcomartin/PlexPy-Remote/wiki/Connect-to-PlexPy-server)
+* [Connect to Tautulli server](https://github.com/wcomartin/PlexPy-Remote/wiki/Connect-to-Tautulli-server)
 
 Connection Issues?
 * [Error Screens](https://github.com/wcomartin/PlexPy-Remote/wiki/Errors)
