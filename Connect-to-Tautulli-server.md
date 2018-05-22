@@ -6,7 +6,7 @@
 
 #### HTTP Host
 
-Enter the IP address of domain of your server here.
+Enter the IP address or domain of your server here.
 
 Example: `192.168.1.1` or `tautulli.domain.com` or `domain.com`.
 
@@ -18,11 +18,11 @@ Enter the port you are using to access your Tautulli server here. If you normall
 
 If you are using reverse proxy without a subdomain add the path here.
 
-Example: If you access PlexPy by going to `domain.com/tautulli` then you need to put `/tautulli` here.
+Example: If you access Tautulli by going to `domain.com/tautulli` then you need to put `/tautulli` here.
 
 #### Enable HTTPS
 
-Enable this if Tautulli or your reverse prexy is setup to use a secure connection.
+Enable this if Tautulli or your reverse proxy is setup to use a secure connection.
 
 #### Server API Key
 
