@@ -26,7 +26,7 @@ Enable this if Tautulli or your reverse proxy is setup to use a secure connectio
 
 #### Server API Key
 
-Enter your Tautulli API key (found in Tautulli under Settings > Access Control).
+Enter your Tautulli API key (found in Tautulli under Settings > Web Interface).
 
 ![manual_settings](https://github.com/wcomartin/PlexPy-Remote/wiki/images/updated_settings_small.png)
 
