@@ -1,5 +1,5 @@
 # Tautulli Remote Wiki
-#### Please note this wiki applies to the new [Tautulli Remote 2.0](https://play.google.com/store/apps/details?id=com.tautulli.tautulli_remote). The old app has deprecated and it is highly recommended to switch over.
+#### Please note this wiki applies to the new [Tautulli Remote 2.0](https://play.google.com/store/apps/details?id=com.tautulli.tautulli_remote). The old app has been deprecated and it is highly recommended to switch over.
 
 ## Getting Started
 1. Download on the [Google Play Store](https://play.google.com/store/apps/details?id=com.tautulli.tautulli_remote)
