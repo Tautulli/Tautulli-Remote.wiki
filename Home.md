@@ -10,3 +10,6 @@
 - [Take a look at how some of Tautulli Remote's features work](https://github.com/Tautulli/Tautulli-Remote/wiki/Features)
 - [Learn about the various settings](https://github.com/Tautulli/Tautulli-Remote/wiki/Settings)
 - [What exactly is OneSignal?](https://github.com/Tautulli/Tautulli-Remote/wiki/OneSignal)
+
+## Troubleshooting
+- [My device registered as 'Unknown or Unofficial App'](https://github.com/Tautulli/Tautulli-Remote/wiki/Troubleshooting#unofficial_app)
