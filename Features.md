@@ -4,11 +4,11 @@ You can terminate a stream by sliding an Activity Card to the left and tapping t
 
 Note: Terminating a stream requires your server to have Plex Pass. You will not be able to slide Activity Cards on servers without Plex Pass.
 
-![terminate-stream-button](/images/terminate-stream-button.jpg)
+![terminate-stream-button](images/terminate-stream-button.jpg)
 
 After tapping on the Terminate Stream button you will be presented with a modal to confirm the termination and to add optional custom messaging.
 
-![terminate-stream-modal](/images/terminate-stream-modal.jpg)
+![terminate-stream-modal](images/terminate-stream-modal.jpg)
 
 #### <a name="termination_caveats">Termination Caveats</a>
 - Plex does not directly respond to termination requests. As a result Tautulli Remote can confirm a termination request was sent successfully but cannot verify that Plex executed on it. This means that terminated streams will linger in the activity list until the next refresh when that stream is no longer present.

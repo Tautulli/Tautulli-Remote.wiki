@@ -17,7 +17,7 @@ To configure a secondary connection go to Settings and tap on the server you wan
 
 You can also see which connection is currently active and which is passive.
 
-![connection-settings](/images/connection-settings.jpg)
+![connection-settings](images/connection-settings.jpg)
 
 #### <a name="basic_authentication">Basic Authentication</a>
 Basic authentication is supported. You must add `username:password@` before the domain section of the connection address.
