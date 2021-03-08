@@ -14,7 +14,7 @@ If you have not consented to the OneSignal Data Privacy you will presented with 
 ![onesignal-privacy-banner](images/onesignal-privacy-banner.jpg)
 
 ### <a name="registering">Registering with OneSignal</a>
-Once you consent to the OneSignal Data Privacy your device needs to register with OneSignal. A banner is displayed informing you to wait to register your server until this process is complete. This process can take upwards of a few minutes depending on how response OneSignal is at the time.
+Once you consent to the OneSignal Data Privacy your device needs to register with OneSignal. A banner is displayed informing you to wait to register your server until this process is complete. This process can take upwards of a few minutes depending on how responsive OneSignal is at the time.
 
 The banner will disappear once the device has successfully registered with OneSignal.
 
