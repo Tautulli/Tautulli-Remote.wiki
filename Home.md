@@ -1,15 +1,12 @@
 # Tautulli Remote Wiki
+#### Please note this wiki applies to the new [Tautulli Remote 2.0](https://play.google.com/store/apps/details?id=com.tautulli.tautulli_remote). The old app has deprecated and it is highly recommended to switch over.
 
-How to Install
-* [Download on the Google Play Store](https://play.google.com/store/apps/details?id=com.williamcomartin.plexpyremote)
+## Getting Started
+1. Download on the [Google Play Store](https://play.google.com/store/apps/details?id=com.tautulli.tautulli_remote)
+2. [Register a Tautulli server](https://github.com/Tautulli/Tautulli-Remote/wiki/Registering-a-Tautulli-server)
+3. [Setup a secondary connection [optional]](https://github.com/Tautulli/Tautulli-Remote/wiki/Settings#secondary_connection)
 
-How to Connect Tautulli Remote to Tautulli
-* [Connect to Tautulli server](https://github.com/wcomartin/PlexPy-Remote/wiki/Connect-to-Tautulli-server)
-
-Connection Issues?
-* [Error Screens](https://github.com/wcomartin/PlexPy-Remote/wiki/Errors)
-* [Test API Connectivity](https://github.com/wcomartin/PlexPy-Remote/wiki/api)
-* [App Fails to Register](https://github.com/Tautulli/Tautulli-Remote/wiki/App-Fails-to-Register)
-
-Tautulli Remote Shows the Wrong Art / Is Missing Library Items
-* [Library Issues](https://github.com/wcomartin/PlexPy-Remote/wiki/Library-issues)
+## Suggested Items
+- [Take a look at how some of Tautulli Remote's features work](https://github.com/Tautulli/Tautulli-Remote/wiki/Features)
+- [Learn about the various settings](https://github.com/Tautulli/Tautulli-Remote/wiki/Settings)
+- [What exactly is OneSignal?](https://github.com/Tautulli/Tautulli-Remote/wiki/OneSignal)
