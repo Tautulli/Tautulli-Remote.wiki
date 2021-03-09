@@ -13,3 +13,5 @@
 
 ## Troubleshooting
 - [My device registered as 'Unknown or Unofficial App'](https://github.com/Tautulli/Tautulli-Remote/wiki/Troubleshooting#unofficial_app)
+
+- [My QR code isn't scanning](https://github.com/Tautulli/Tautulli-Remote/wiki/Troubleshooting#qr_scan_isses)
