@@ -18,13 +18,19 @@ Make sure your QR code is on a white background. Dark mode settings in browsers 
 
 #### <a name="notification_issues">My notifications aren't working</a>
 There are two common types of notification issues you may be running into.
-##### Notifications are a generic 'Tautulli Notification'
+##### <a name="notification_encryption_issue">Notifications are a generic 'Tautulli Notification'</a>
 
 ![encrypted_notification](images/encrypted_notification.jpg)
 
-This indicates that Tautulli is sending the notifications encrypted but Tautulli Remote is unable to decrypt them. This is likely due to Tautulli having incorrect device information, [re-registering with Tautulli](https://github.com/Tautulli/Tautulli-Remote/wiki/Registering-a-Tautulli-server) should fix this issue.
+This indicates that Tautulli is sending the notifications encrypted but Tautulli Remote is unable to decrypt them. It is likely you still have the old Tautulli Remote configured in Tautulli. Both versions of Tautulli Remote will show up as distinct `Registered Devices`.
 
-##### Notifications are not showing up on the device
+1. Switch the device in the `Notification Agent` over to the new device.
+
+![notification_device](images/notification_device.jpg)
+
+2. Make sure to remove the old app from `Registered Devices` to avoid possible future issues.
+
+##### <a name="notification_missing_issue">Notifications are not showing up on the device</a>
 1. Make sure you setup a `Tautulli Remote Android App` Notification Agent setup in Tautulli under Settings > Notification Agents
 2. Verify communication to onesignal.com is not blocked upstream of your Tautulli server (eg. Pi-hole)
 3. Verify communication to onesignal.com from Tautulli Remote, communication issues can be [seen on the Settings page](https://github.com/Tautulli/Tautulli-Remote/wiki/OneSignal#communication_issues)
