@@ -20,7 +20,7 @@ The banner will disappear once the device has successfully registered with OneSi
 
 ![onesignal-privacy-banner](images/onesignal-registration-banner.jpg)
 
-### Communication issues with OneSignal
+### <a name="communication_issues">Communication issues with OneSignal</a>
 If your device is unable to communicate with onesignal.com a banner will be displayed when opening the Settings page.
 
 This banner contains a button to run another check and will disappear once the device has verified it can communicate with onesignal.com.
