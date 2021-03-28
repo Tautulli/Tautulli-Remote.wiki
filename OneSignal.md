@@ -2,7 +2,7 @@
 ### OneSignal Data Privacy
 Tautulli Remote uses [OneSignal](https://onesignal.com/) to handle delivery of notifications.
 
-With [encryption enabled](https://github.com/Tautulli/Tautulli-Wiki/wiki/Frequently-Asked-Questions#notifications-pycryptodome) in Tautulli there is no Personally Identifiable Information (PII) collected. Some non-PII user information is collected and cannot be encrypted. Read the [OneSignal Privacy Policy](https://onesignal.com/privacy) for more details. Without encryption the contents of the notifications are sent to OneSignal in plain text.
+With [encryption enabled](https://github.com/Tautulli/Tautulli/wiki/Frequently-Asked-Questions#notifications-pycryptodome) in Tautulli there is no Personally Identifiable Information (PII) collected. Some non-PII user information is collected and cannot be encrypted. Read the [OneSignal Privacy Policy](https://onesignal.com/privacy) for more details. Without encryption the contents of the notifications are sent to OneSignal in plain text.
 
 Notification data sent through OneSignal's API will be [deleted after ~30 days](https://documentation.onesignal.com/docs/handling-personal-data#deleting-notification-data).
 
