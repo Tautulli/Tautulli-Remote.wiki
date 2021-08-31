@@ -38,5 +38,5 @@ This indicates that Tautulli is sending the notifications encrypted but Tautulli
 
 If you continue to have issues reach out through a [support method](https://tautulli.com/#support) for additional assistance.
 
-##### <a name="ios_tracking_disabled">Consent to OneSignal Data Privacy is disabled for iOS</a>
+#### <a name="ios_tracking_disabled">Consent to OneSignal Data Privacy is disabled for iOS</a>
 In order to consent to the OneSignal Data Privacy Tautulli Remote requires Notification and Tracking permissions. If you have declined either of these permissions you will need to accept them. If you have disabled the ability for any app to request to track under iOS settings you will need to allow that.
