@@ -22,8 +22,10 @@ If your device is unable to communicate with relay.tautulliremote.com a banner w
 This banner contains a button to run another check and will disappear once the device has verified it can communicate with the relay.
 
 ### <a name="server_version">Tautulli server version</a>
-Notifications are delivered through the relay from Tautulli vX.Y.Z onwards. A server running an older version cannot send notifications through the relay.
+Notifications are delivered through the relay from Tautulli v2.18.0 onwards. A server running an older version cannot send notifications through the relay.
+
+If one of your registered servers is running an older version a banner is displayed when opening the Settings page, naming the server that needs updating.
 
 Older servers deliver notifications through OneSignal, which stops working on October 1st, 2026. Update Tautulli on that server to continue receiving notifications from it.
 
-Nothing needs to be done in the app once the server has been updated. The next time you open the app it registers with the server again, and notifications from it resume.
+Nothing needs to be done in the app once the server has been updated. The next time you open the app it registers with the server again, the banner disappears, and notifications from it resume.
