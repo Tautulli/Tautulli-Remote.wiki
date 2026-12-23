@@ -1,28 +1,18 @@
 ## OneSignal
+Tautulli Remote no longer uses OneSignal. Versions of the app and of Tautulli that still depend on it can't send or receive notifications.
+
 ### OneSignal Data Privacy
-Tautulli Remote uses [OneSignal](https://onesignal.com/) to handle delivery of notifications.
-
-With [encryption enabled](https://github.com/Tautulli/Tautulli/wiki/Frequently-Asked-Questions#notifications-pycryptodome) in Tautulli there is no Personally Identifiable Information (PII) collected. Some non-PII user information is collected and cannot be encrypted. Read the [OneSignal Privacy Policy](https://onesignal.com/privacy) for more details. Without encryption the contents of the notifications are sent to OneSignal in plain text.
-
-Notification data sent through OneSignal's API will be [deleted after ~30 days](https://documentation.onesignal.com/docs/handling-personal-data#deleting-notification-data).
-
-Once you accept, this device will register with OneSignal. Consent can later be revoked to prevent further communication sent to OneSignal.
+Notifications now go through the Tautulli Remote relay. See [Privacy](https://docs.tautulliremote.com/notifications#privacy) in the new docs.
 
 ### Consenting to OneSignal Data Privacy
-If you have not consented to the OneSignal Data Privacy you will presented with a banner on the settings page notifying you that you cannot receive notifications without consenting. In the banner there is a button that will take you to the privacy page where you can consent.
-
-![onesignal-privacy-banner](images/onesignal-privacy-banner.jpg)
+See [Registering for notifications](https://docs.tautulliremote.com/notifications#registering-for-notifications) in the new docs.
 
 ### <a name="registering">Registering with OneSignal</a>
-Once you consent to the OneSignal Data Privacy your device needs to register with OneSignal. A banner is displayed informing you to wait to register your server until this process is complete. This process can take upwards of a few minutes depending on how responsive OneSignal is at the time.
+This no longer works. To get notifications again:
 
-The banner will disappear once the device has successfully registered with OneSignal.
-
-![onesignal-privacy-banner](images/onesignal-registration-banner.jpg)
+1. Update Tautulli to v2.18.0 or newer.
+2. Update Tautulli Remote to the newest version from the [App Store](https://apps.apple.com/us/app/tautulli-remote/id1570909086) or [Google Play](https://play.google.com/store/apps/details?id=com.tautulli.tautulli_remote), then open it.
+3. Follow [Registering for notifications](https://docs.tautulliremote.com/notifications#registering-for-notifications) in the new docs.
 
 ### <a name="communication_issues">Communication issues with OneSignal</a>
-If your device is unable to communicate with onesignal.com a banner will be displayed when opening the Settings page.
-
-This banner contains a button to run another check and will disappear once the device has verified it can communicate with onesignal.com.
-
-![onesignal-connection-banner](images/onesignal-connection-banner.jpg)
+The app no longer contacts OneSignal. If you see this warning, follow the steps under [Registering with OneSignal](#registering).
